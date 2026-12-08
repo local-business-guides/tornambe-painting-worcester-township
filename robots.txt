@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/tornambe-painting-worcester-township/sitemap.xml
+Sitemap: https://local-business-guides.github.io/tornambe-painting-worcester-township/news-sitemap.xml

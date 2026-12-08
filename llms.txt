@@ -25,6 +25,9 @@
 - [Best Collegeville Painters Worcester Township](https://local-business-guides.github.io/tornambe-painting-worcester-township/best-collegeville-painters-worcester-township/): Best Collegeville Painters Worcester Township can help you plan a clean, prepared finish. Call Tornambe Painting to discuss your Worcester Township project.
 - [Top Rated Collegeville Painters Worcester Township](https://local-business-guides.github.io/tornambe-painting-worcester-township/top-rated-collegeville-painters-worcester-township/): Top Rated Collegeville Painters Worcester Township brings careful prep and clean results to local projects. Call Tornambe Painting to talk through your plans.
 
+## Newsroom
+- [Collegeville Area Property Owners Have a New Painter Guide from Tornambe Painting](https://local-business-guides.github.io/tornambe-painting-worcester-township/news/2026-12-08-collegeville-area-property-owners-have-a-new/): Tornambe Painting has shared a Collegeville painters guide in an article, video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Collegeville Painters in Worcester Township, Pennsylvania](https://local-business-guides.github.io/tornambe-painting-worcester-township/): Get careful interior and exterior painting for your Worcester Township home or business, with preparation built into every project. Call +1267-328-4756.
 - [About Tornambe Painting](https://local-business-guides.github.io/tornambe-painting-worcester-township/about/): About Tornambe Painting, Worcester Township.
@@ -32,4 +35,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/tornambe-painting-worcester-township/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/tornambe-painting-worcester-township/news/rss.xml)
 - [Main resource site](https://tornambe-painting-worcester.localwebsites.chatgpt.site)
